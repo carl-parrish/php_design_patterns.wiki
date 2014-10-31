@@ -46,7 +46,7 @@ All five principles are related if you break one odds are you're breaking some o
 
 ## The Single Responsiblity Principle
 
-The Single Responsiblity Principle states that a class should have one, and only one reason to change. In other words a class' scope and responsiblity should be narrowly focused and have a cohesive set of available methos, so make sure that all of the methods in a class are aligned with the overall responsiblity of that class. 
+The Single Responsiblity Principle states that a class should have one, and only one reason to change. In other words a class' scope and responsiblity should be narrowly focused and have a cohesive set of available methods, so make sure that all of the methods in a class are aligned with the overall responsibility of that class. 
 
 
 ## The Open Closed Principle
@@ -55,7 +55,7 @@ The Open Closed principle states that code is open for extension but closed for 
 
 ## The Liskov Substitution Principle
 
-The Liskov Substitution Principle states that you should be able to use any inplementation of an abstraction in any place that accepts that abstracion. Or to say it plainer if a class uses an inplementation of an interface, it must be able to use **any** implementation of that interface without requiring any modifications. 
+The Liskov Substitution Principle states that you should be able to use any implementation of an abstraction in any place that accepts that abstraction. Or to say it plainer if a class uses an implementation of an interface, it must be able to use **any** implementation of that interface without requiring any modifications. 
 
 ```
 This principle states that objects should be replaceable with instances of their subtypes without altering the correctness of that program. 
@@ -64,7 +64,7 @@ This principle states that objects should be replaceable with instances of their
 
 ## The Interface Segregation Principle
 
-The Interface Segregation principle states that no implemenation of an interface should be forced to depend on methods it does not use. 
+The Interface Segregation principle states that no implementation of an interface should be forced to depend on methods it does not use. 
 
 ## The Dependency Inversion Principle
 
